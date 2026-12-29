@@ -32,4 +32,4 @@ docker compose up -d
 Используйте код с осторожностью.
 4. Откройте в браузере http://localhost:8080/, завершите стандартную установку WordPress и активируйте плагин и тему проекта в панели администратора.
 
-[![Перейти на сайт](https://shields.io)](https://clck.ru/3XvkJw)
+[![Перейти на прототип](https://shields.io)](https://clck.ru/3XvkJw)
